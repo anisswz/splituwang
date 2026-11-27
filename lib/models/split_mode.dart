@@ -1,0 +1,1 @@
+enum SplitMode { byAmount, equally }
